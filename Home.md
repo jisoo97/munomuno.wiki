@@ -38,10 +38,10 @@
 4. 각기 다른 파일 만들기 jisoo.txt  
 `git status(빨강)`  
 `git add *`  
-`git status(초록)`
-`git commit -m '_____'`
-`git push` ---> 서버(github) 확인
-`git pull` ---> 서로 파일 다운로드 받았는지(local repository) 확인
+`git status(초록)`  
+`git commit -m '_____'`  
+`git push` ---> 서버(github) 확인  
+`git pull` ---> 서로 파일 다운로드 받았는지(local repository) 확인  
 
 5. 같은 파일에 작업(conflict)
 * jisoo.txt에 작성
@@ -50,7 +50,7 @@
 * 위 작업 반복
 
 6. branch 생성/Merge -> 시간 되면
-`git branch 'develop'`
-`git checkout develop`
-`master로 전환 후`
+`git branch 'develop'`  
+`git checkout develop`  
+`master로 전환 후`  
 `git merge branch`
