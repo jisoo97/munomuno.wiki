@@ -1,5 +1,3 @@
-Welcome to the munomuno wiki!
-# HI
-## HEllO
-### 작아진다
-**Bold**
+##필요성
+##git 설치
+    다운로드까지 10분
