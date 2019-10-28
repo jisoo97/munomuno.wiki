@@ -49,7 +49,7 @@
 * 다른 한 명이 수정 후 (add -> commit -> push(error) -> pull(conflict) -> 수정 -> add -> commit -> push)
 * 위 작업 반복
 
-6. branch 생성/Merge -> 시간 되면
+6. branch 생성/Merge -> 시간 되면  
 `git branch 'develop'`  
 `git checkout develop`  
 `master로 전환 후`  
