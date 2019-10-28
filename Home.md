@@ -20,8 +20,8 @@
 6. commit  
 `git commit -m "Add readme.md by Jisoo"`
 7. global 변수 설정  
-`git config --global user.name "Jisoo Kim"`
-`git config --global user.email jisoo97@postech.ac.kr`
+`git config --global user.name "Jisoo Kim"
+git config --global user.email jisoo97@postech.ac.kr`
 8. 다시 commit  
 9. Origin branch 만들기  
 `git remote add origin "____주소____"`
