@@ -7,11 +7,11 @@
 * 다운로드까지 10분
 
 ## 3. 네트워크 원리
-## 4. github 가입
-1. 가입
-2. (개인) repository 생성
-3. local 저장소 생성
-    `git init`
+## 4. github 가입  
+#1. 가입  
+#2. (개인) repository 생성
+3. local 저장소 생성  
+#`git init`
 4. 파일 만들기 readme.md
     git status(빨간색)
 5. commit 준비상태로 만들기
